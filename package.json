@@ -1,0 +1,13 @@
+{
+  "name": "arc-cctp-flow-analytics",
+  "version": "1.0.0",
+  "description": "Analyze CCTP bridge inflows/outflows to Arc by source chain, size bucket, and top addresses.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "viem": "^2.22.16"
+  }
+}
